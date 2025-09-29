@@ -1,0 +1,16 @@
+# Arquivos do Python
+*.pyc
+__pycache__/
+
+# Pasta da máquina virtual
+venv/
+
+# Arquivos do Django
+db.sqlite3
+*.log
+
+# Configurações locais
+.env
+
+# Pastas do VS Code
+.vscode/

@@ -1,0 +1,59 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<!-- Hero Section -->
+<section class="hero">
+    <div class="container">
+        <h2>Gerenciamento de Estoque para Pães de Mel</h2>
+        <p>Controle seu estoque de forma eficiente e aumente a produtividade da sua empresa com nossa solução especializada.</p>
+    </div>
+</section>
+
+<!-- Dashboard Section -->
+<section class="dashboard">
+    <div class="container">
+        <h2 class="section-title">Visão Geral do Estoque</h2>
+        <div class="dashboard-cards">
+            <div class="dashboard-card">
+                <div class="card-label">Total de Produtos</div>
+                <div class="card-value">{{ total_produtos }}</div>
+                <div class="card-label">Cadastrados</div>
+            </div>
+            <div class="dashboard-card">
+                <div class="card-label">Estoque Baixo</div>
+                <div class="card-value">{{ estoque_baixo }}</div>
+                <div class="card-label">Produtos</div>
+            </div>
+            <div class="dashboard-card gold">
+                <div class="card-label">Valor Total</div>
+                <div class="card-value">R$ {{ valor_total|floatformat:2 }}</div>
+                <div class="card-label">Em Estoque</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Features Section -->
+<section class="features">
+    <div class="container">
+        <h2 class="section-title">Funcionalidades Principais</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📦</div>
+                <h3>Controle de Estoque</h3>
+                <p>Acompanhe em tempo real a quantidade de produtos disponíveis, entradas e saídas do seu estoque.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">➕</div>
+                <h3>Cadastro de Produtos</h3>
+                <p>Adicione novos produtos ao seu catálogo com informações detalhadas como nome, categoria e preço.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Relatórios e Análises</h3>
+                <p>Gere relatórios detalhados sobre o desempenho dos seus produtos e tome decisões baseadas em dados.</p>
+            </div>
+        </div>
+    </div>
+</section>
+{% endblock %}

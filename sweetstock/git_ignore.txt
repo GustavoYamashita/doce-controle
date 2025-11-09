@@ -1,0 +1,39 @@
+# Arquivos compilados do Python
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+
+# Banco de dados local
+db.sqlite3
+
+# Arquivos de migração (opcional, se não quiser versionar)
+*/migrations/*.py
+*/migrations/*.pyc
+
+# Configurações locais
+.env
+*.env
+
+# Logs
+*.log
+
+# Arquivos de cache
+*.pot
+*.mo
+
+# Diretórios de build e estáticos
+staticfiles/
+media/
+dist/
+build/
+
+# IDEs e editores
+.vscode/
+.idea/
+*.swp
+
+# Arquivos de testes
+.coverage
+.pytest_cache/
